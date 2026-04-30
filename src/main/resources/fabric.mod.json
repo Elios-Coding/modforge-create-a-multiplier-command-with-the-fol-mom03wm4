@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "create-a-multiplier-command-with-the-fol-mom03wm4",
+  "version": "${version}",
+  "name": "CreateAMultiplierCommandWithTheFol",
+  "description": "Adds command-controlled block and mob drop multipliers with safe Fabric command registration.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/create-a-multiplier-command-with-the-fol-mom03wm4/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.createamultipliercommandwiththefol.CreateAMultiplierCommandWithTheFolMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "create-a-multiplier-command-with-the-fol-mom03wm4.mixins.json"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "com.modforge.createamultipliercommandwiththefol.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CreateAMultiplierCommandWithTheFolModMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "minVersion": "0.8"
+}
